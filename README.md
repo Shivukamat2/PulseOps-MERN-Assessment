@@ -291,7 +291,7 @@ Check the stored HTTP status, safe failure reason, and configured expected statu
 
 ## Screenshots
 
-No screenshots are included because none were captured for this documentation update. Add genuine dashboard and monitor-detail screenshots here before submission if desired.
+No PulseOps application screenshots were supplied, so dashboard or monitor-detail images are not linked here. The supplied images show the CodeZero development workspace rather than the running application; the cropped development screenshots are documented in [the Code0 development activity record](docs/code0-usage.md#additional-development-screenshots). MongoDB Atlas screenshots remain excluded because they contain database-user, cluster/account, or IP information.
 
 ## Author
 

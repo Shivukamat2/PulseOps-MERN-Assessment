@@ -36,3 +36,27 @@ The prompt descriptions below are labelled summaries of actual requests from the
 - **AI contribution:** Traced the initial browser API failure to the frontend being opened at one local hostname while CORS allowed the other (`localhost` versus `127.0.0.1`); added only the local alias to the allowlist. Later connected the sidebar Monitoring action, displayed actual manual-check outcomes, preserved history on partial refresh failures, and corrected the `adjustMonitorTotal` scope issue found during documentation review.
 - **Developer verification/corrections:** The developer required that CORS not be disabled, actual APIs be used, no fake data be introduced, and no browser or lint results be claimed without running them. The CORS fix was verified for both local origins and an untrusted origin; the focused pagination helper test reported **3 passed, 0 failed, 0 skipped**.
 - **Outcome:** The backend suite and frontend build both passed in the latest verification. The local origin mismatch, missing `formatUptime` runtime import, and out-of-scope monitor-total helper are documented with their corrections. No screenshot evidence was invented.
+
+### Development session screenshot
+
+The supplied CodeZero workspace screenshot documents a PulseOps development/debugging session:
+
+![CodeZero development session](screenshots/codezero-development-session.webp)
+
+CodeZero shows the “Review PulseOps project architecture” task and PowerShell commands targeting the local `/api/monitors` endpoint. The terminal reports a successful MongoDB connection and the PulseOps API listening on port 5000.
+
+The supplied MongoDB Atlas screenshots were excluded because they display database-user, cluster/account, or IP information. No PulseOps application UI screenshots were supplied.
+
+### Additional development screenshots
+
+The following supplied screenshots document the README editing session and backend startup. Cropped copies omit visible local user/path or account details; the supplied originals were left untouched.
+
+**README documentation workspace**
+
+![PulseOps README editing in CodeZero](screenshots/codezero-documentation-workspace.png)
+
+**Backend startup and MongoDB connection**
+
+![PulseOps backend startup in the CodeZero development session](screenshots/codezero-backend-startup-session.png)
+
+The supplied environment-example screenshot was excluded because it displays a connection-string template.
